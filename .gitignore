@@ -1,0 +1,10 @@
+# Large models
+*.h5
+*.keras
+
+# Virtual environments
+tf_env/
+venv/
+
+# Datasets (if large)
+food_dataset/
